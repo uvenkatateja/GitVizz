@@ -1,0 +1,44 @@
+name: Feature Request
+description: Suggest a new feature or improvement for GitVizz
+title: "[FEATURE] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping shape the future of GitVizz!
+        Check the [roadmap](../../blob/main/README.md#roadmap) first — your idea might already be planned.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which area does this feature relate to?
+      options:
+        - AI / LLM Features (chat, context builder, documentation)
+        - Graph Visualization (dependency graphs, search)
+        - Language Support (new parser for Rust, Swift, Kotlin, etc.)
+        - Frontend UI / UX
+        - Backend / API
+        - GitVizz Core Library (gitvizz/)
+        - Deployment / Docker / Infrastructure
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the problem or limitation you are facing.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Describe the solution you'd like
+      description: A clear description of what you want to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Have you considered any workarounds or alternative approaches?

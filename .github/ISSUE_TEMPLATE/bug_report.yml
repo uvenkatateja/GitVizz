@@ -1,0 +1,59 @@
+name: Bug Report
+description: Report a bug in GitVizz (frontend, backend, or core library)
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please fill out all sections so we can reproduce and fix it quickly.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Which component is affected?
+      options:
+        - Frontend (Next.js UI)
+        - Backend (FastAPI server)
+        - GitVizz Core Library (gitvizz/)
+        - Docker / docker-compose setup
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: A clear description of what went wrong. Include the full error message or stack trace if available.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: |
+        Example:
+        1. Paste this GitHub URL: `https://github.com/...`
+        2. Click "Analyze Repository"
+        3. See error in the graph view
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: |
+        Please fill in:
+        - OS: (e.g. macOS 14, Ubuntu 22.04, Windows 11)
+        - Setup method: Docker / Manual
+        - LLM Provider used: (OpenAI / Anthropic / Gemini / Groq)
+        - Browser (if frontend): (e.g. Chrome 122)
+        - GitVizz version / commit SHA:
+    validations:
+      required: true
